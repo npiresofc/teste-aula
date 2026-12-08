@@ -1,0 +1,110 @@
+/* Configurações gerais da página */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    color: #333;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    transition: 0.5s;
+}
+
+header {
+    background-color: #fff;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: 0.5s;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+}
+
+main {
+    flex: 1; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    width: 400px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    transition: 0.5s;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
+#botaoTema {
+    margin-top: 15px;
+    padding: 8px 15px;
+    cursor: pointer;
+    border: 1px solid #333;
+    background-color: transparent;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+section {
+    background-color: white;
+    width: 600px; 
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    margin: 40px;
+    display: flex; 
+    align-items: center;
+    gap: 30px;
+    
+    transition: 0.5s;
+}
+
+.dupla{
+    display: flex;
+    flex-direction: column;
+}
+
+#foto-perfil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; 
+    object-fit: cover;
+    border: 3px solid #4CAF50; 
+    background-color: #ccc;
+    flex-shrink: 0;
+    align-self: flex-start; 
+
+}
+
+
+#textos-perfil {
+    text-align: left; 
+}
+
+#textos-perfil h2 {
+    margin-top: 0;
+    color: #4CAF50;
+}
+
+#textos-perfil p {
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+button:hover{
+    transform: scale(1.1);
+}
